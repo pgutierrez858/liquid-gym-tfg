@@ -14,7 +14,8 @@ GameObject:
   - component: {fileID: 4302405706201061501}
   - component: {fileID: 5051319347201172264}
   - component: {fileID: 8819540904338230072}
-  m_Layer: 0
+  - component: {fileID: 5001728593939315872}
+  m_Layer: 10
   m_Name: DistractionRobot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -150,3 +151,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 0}
+--- !u!135 &5001728593939315872
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4434914165791413898}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 4
+  m_Center: {x: 0, y: 0, z: 0}
